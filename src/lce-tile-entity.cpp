@@ -456,6 +456,7 @@ private:
     E(dispenser, Dispenser);
     E(trap, Dispenser);
     E(note_block, NoteBlock);
+    E(noteblock, NoteBlock);
     E(music, NoteBlock);
     E(comparator, Comparator);
     E(daylight_detector, Identical);
